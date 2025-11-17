@@ -1,0 +1,6 @@
+@PeaQStoreBackend_HostAddress = http://localhost:5232
+
+GET {{PeaQStoreBackend_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

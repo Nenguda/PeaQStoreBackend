@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "bjHXKXPE7GL2sDUuFxBpcqfuvupnY0H9TzHrQlB5su4=",
+  "Source": "PeaQStoreBackend",
+  "BasePath": "_content/PeaQStoreBackend",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
